@@ -1,0 +1,129 @@
+﻿Barnabé Sansquille et l'Île qui n'existait pas
+Licence d'utilisation : jeu gratuit, tous droits réservés
+Version du 28 décembre 2026. English version below.
+
+© 2026 Damien Chianura (www.chianura.be). Tous droits réservés.
+
+En téléchargeant ou en lançant le jeu, vous acceptez ces conditions.
+
+1. LE JEU EST GRATUIT
+   Vous pouvez l'installer et y jouer sans payer, sur tous vos ordinateurs, chez vous comme dans une école,
+   une association ou un événement gratuit. Vous pouvez en garder une copie de sauvegarde pour vous.
+
+2. PARTAGER : LE LIEN, PAS LE FICHIER
+   Le jeu se télécharge uniquement sur les pages publiées par l'auteur. Partagez leur lien autant que vous
+   voulez. Sans accord écrit de l'auteur, il est interdit de donner des copies du jeu, de le remettre en
+   ligne ailleurs, de le vendre, de le louer, de l'inclure dans une offre ou une compilation, ou d'y ajouter
+   de la publicité.
+
+3. CAPTURES D'ÉCRAN, VIDÉOS, DIRECTS ET ARTICLES
+   Vous pouvez faire des captures d'écran du jeu, le filmer, publier et diffuser ces images et ces vidéos, et
+   les commenter, y compris sur un site ou une chaîne qui vous rapporte de l'argent.
+   Citez son titre et, si possible, sa page officielle.
+
+4. CE QUI RESTE RÉSERVÉ
+   Sans accord écrit de l'auteur, il est interdit :
+   - d'extraire, de modifier, de réutiliser ou de publier à part le code, l'histoire, les textes, les
+     personnages, les images, les musiques, les bruitages, les voix ou les fichiers du projet ;
+   - de publier une version modifiée, une traduction, une suite ou un produit dérivé ;
+   - de retirer les mentions d'auteur ou de se présenter comme l'auteur du jeu ;
+   - d'utiliser le contenu du jeu pour entraîner une intelligence artificielle ou pour imiter ses voix. La
+     fouille de textes et de données est réservée, au sens de l'article 4 de la directive (UE) 2019/790.
+   Par exception, les dessins et récits de fans, gratuits et signalés comme tels, sont les bienvenus.
+
+5. DONS
+   Un don est libre et facultatif : https://www.paypal.com/paypalme/dchianura
+   Il ne donne droit à rien de plus : ni contenu, ni assistance, ni droit sur le jeu.
+
+6. COMPOSANTS D'AUTRES AUTEURS
+   Le jeu contient des composants d'autres auteurs, chacun sous sa propre licence : SDL3, le moteur .NET
+   de Microsoft et trois polices de caractères. Leurs textes sont dans le dossier « licences ». En utilisant
+   le jeu, vous acceptez aussi ces licences. Pour ces composants, leur licence l'emporte sur celle-ci.
+
+7. DONNÉES PERSONNELLES
+   Le jeu ne collecte rien et n'envoie rien. Sauvegardes et réglages restent sur votre ordinateur. Seul le
+   bouton de don ouvre une page web, dans votre navigateur, quand vous cliquez dessus.
+
+8. INTELLIGENCE ARTIFICIELLE
+   Le code, les textes, les images, les musiques et les voix ont été réalisés avec l'aide d'outils
+   d'intelligence artificielle générative. Aucune voix n'imite volontairement une personne réelle.
+
+9. ABSENCE DE GARANTIE
+   Le jeu est fourni gratuitement et en l'état, sans garantie. Dans les limites permises par la loi, l'auteur
+   n'est pas responsable des dommages liés à son utilisation.
+
+10. FIN DE LA LICENCE, VOS DROITS ET DROIT APPLICABLE
+   Si vous ne respectez pas ces conditions, vous n'avez plus le droit d'utiliser le jeu.
+   Rien ici ne réduit les droits que la loi vous donne malgré toute clause contraire.
+   Si une clause n'est pas valable, les autres restent en vigueur.
+   Le droit belge s'applique, sans vous priver des protections obligatoires de votre pays.
+   Si les deux versions diffèrent, la version française fait foi.
+
+Demander un accord : www.chianura.be
+
+
+----------------------------------------------------------------------------------------------------
+
+
+Barnabé Sansquille and the Island That Didn't Exist
+(original title: Barnabé Sansquille et l'Île qui n'existait pas)
+End-user licence: free game, all rights reserved
+Version of 28 December 2026. Version française ci-dessus.
+
+© 2026 Damien Chianura (www.chianura.be). All rights reserved.
+
+By downloading or running the game, you accept these terms.
+
+1. THE GAME IS FREE OF CHARGE
+   You may install and play it at no cost, on all your computers, at home or in a school, a non-profit
+   organisation or a free event. You may keep one backup copy for yourself.
+
+2. SHARE THE LINK, NOT THE FILE
+   The game may be downloaded only from the pages published by the author. Share their link as much as you
+   like. Without the author's written permission, you may not give copies of the game away, upload it
+   elsewhere, sell it, rent it, include it in an offer or a compilation, or add advertising to it.
+
+3. SCREENSHOTS, VIDEOS, STREAMS AND ARTICLES
+   You may take screenshots of the game, record it, publish and stream those images and videos, and comment on
+   them, including on a site or channel that earns you money.
+   Please credit its title and, where possible, its official page.
+
+4. WHAT REMAINS RESERVED
+   Without the author's written permission, you may not:
+   - extract, modify, reuse or publish separately the code, story, texts, characters, images, music, sound
+     effects, voices or project files;
+   - publish a modified version, a translation, a sequel or a derivative work;
+   - remove the author's notices or present yourself as the author of the game;
+   - use the content of the game to train artificial intelligence or to imitate its voices. Text and data
+     mining rights are reserved under Article 4 of Directive (EU) 2019/790.
+   As an exception, fan art and fan fiction are welcome, provided they are free and labelled as fan-made.
+
+5. DONATIONS
+   Donations are voluntary: https://www.paypal.com/paypalme/dchianura
+   They give no additional entitlement: no content, no support and no right in the game.
+
+6. COMPONENTS BY OTHER AUTHORS
+   The game contains components by other authors, each under its own licence: SDL3, the Microsoft .NET
+   runtime and three fonts. Their texts are in the "licences" folder. By using the game, you also accept those
+   licences. For those components, their own licence prevails over this one.
+
+7. PERSONAL DATA
+   The game collects nothing and sends nothing. Saved games and settings stay on your computer. Only the
+   donation button opens a web page, in your browser, when you click it.
+
+8. ARTIFICIAL INTELLIGENCE
+   The code, texts, images, music and voices were made with the help of generative artificial intelligence
+   tools. No voice deliberately imitates a real person.
+
+9. NO WARRANTY
+   The game is provided free of charge and as is, without warranty. To the extent permitted by law, the
+   author is not liable for damage related to its use.
+
+10. TERMINATION, YOUR RIGHTS AND GOVERNING LAW
+   If you do not comply with these terms, you may no longer use the game.
+   Nothing here reduces the rights that the law grants you regardless of contrary terms.
+   If one clause is not valid, the others remain in force.
+   Belgian law applies, without depriving you of the mandatory protections of your country.
+   If the two versions differ, the French version prevails.
+
+To ask for permission: www.chianura.be

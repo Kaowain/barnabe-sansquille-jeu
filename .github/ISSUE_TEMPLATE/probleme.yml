@@ -1,0 +1,21 @@
+name: Problème ou blocage / Problem or stuck
+description: Un bug, une énigme trop dure, une faute / A bug, a puzzle that is too hard, a typo
+body:
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Que s'est-il passé ? / What happened?
+      description: Où étiez-vous, et que vouliez-vous faire ? Évitez de dévoiler la fin dans le titre. / Where were you, and what were you trying to do? Please keep the ending out of the title.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version du jeu / Game version
+      description: En bas du sommaire de l'écran titre / At the bottom of the title screen
+      placeholder: 1.14.1
+  - type: textarea
+    id: details
+    attributes:
+      label: Capture ou message d'erreur / Screenshot or error message
+      description: "En cas de plantage / After a crash: %TEMP%\\barnabe-sansquille-erreur.txt"
