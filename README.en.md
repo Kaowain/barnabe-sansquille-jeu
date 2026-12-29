@@ -47,7 +47,7 @@ Stuck? The notebook gives more and more precise hints. As a last resort, the [so
 
 ## Support
 
-The game is free. To thank its author: [buy him a coffee with PayPal](https://www.paypal.com/paypalme/dchianura).
+The game is free. To thank its author: [join the crew on Patreon](https://www.patreon.com/cw/DamienChianura) or [buy him a coffee with PayPal](https://www.paypal.com/paypalme/dchianura).
 
 ## Licence
 

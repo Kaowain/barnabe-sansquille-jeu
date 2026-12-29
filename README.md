@@ -47,7 +47,7 @@ Coincé ? Le carnet donne des indices de plus en plus précis. En dernier recour
 
 ## Soutenir
 
-Le jeu est gratuit. Pour remercier l'auteur : [lui offrir un café avec PayPal](https://www.paypal.com/paypalme/dchianura).
+Le jeu est gratuit. Pour remercier l'auteur : [rejoindre l'équipage sur Patreon](https://www.patreon.com/cw/DamienChianura) ou [lui offrir un café avec PayPal](https://www.paypal.com/paypalme/dchianura).
 
 ## Licence
 
