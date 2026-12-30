@@ -8,7 +8,7 @@ A free and complete comedy point & click for Windows: 11 places, 4 acts, about 3
 
 [![Coffee spills over the map, and an island appears](images/en/apercu.webp)](https://barnabesansquille.chianura.be/en/)
 
-### [Download the game](https://github.com/Kaowain/barnabe-sansquille-jeu/releases/latest) · [Official website and trailer](https://barnabesansquille.chianura.be/en/)
+### [Install from the Microsoft Store](https://apps.microsoft.com/detail/9MZNSVH1WDDR) · [Download the zip](https://github.com/Kaowain/barnabe-sansquille-jeu/releases/latest) · [Official website and trailer](https://barnabesansquille.chianura.be/en/)
 
 ## The story
 
@@ -23,6 +23,10 @@ You have a quill, an eraser and one day to make up its heritage, cuisine, wildli
 | ![Stacked Cup Lighthouse](images/en/phare.webp) | ![Wreck of the Saucer](images/en/epave.webp) |
 
 ## Install
+
+**The easy way:** [the Microsoft Store](https://apps.microsoft.com/detail/9MZNSVH1WDDR). Nothing to unblock, and updates install themselves.
+
+**With the zip:**
 
 1. Download the `…-win-x64.zip` file from the [latest release](https://github.com/Kaowain/barnabe-sansquille-jeu/releases/latest) (Windows 10 or 11, 64-bit).
 2. **Before extracting:** right-click the zip, Properties, tick "Unblock". The game is not signed: without this, Windows shows a warning.

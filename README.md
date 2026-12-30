@@ -8,7 +8,7 @@ Un point & click comique pour Windows, gratuit et complet : 11 lieux, 4 actes, e
 
 [![Le café se renverse sur la carte, et une île apparaît](images/apercu.webp)](https://barnabesansquille.chianura.be)
 
-### [Télécharger le jeu](https://github.com/Kaowain/barnabe-sansquille-jeu/releases/latest) · [Site officiel et bande-annonce](https://barnabesansquille.chianura.be)
+### [Installer depuis le Microsoft Store](https://apps.microsoft.com/detail/9MZNSVH1WDDR) · [Télécharger le zip](https://github.com/Kaowain/barnabe-sansquille-jeu/releases/latest) · [Site officiel et bande-annonce](https://barnabesansquille.chianura.be)
 
 ## L'histoire
 
@@ -23,6 +23,10 @@ Il vous reste une plume, une gomme et une journée pour lui fabriquer un patrimo
 | ![Phare des Tasses Empilées](images/phare.webp) | ![Épave de la Soucoupe](images/epave.webp) |
 
 ## Installer
+
+**Le plus simple :** [le Microsoft Store](https://apps.microsoft.com/detail/9MZNSVH1WDDR). Rien à débloquer, et les mises à jour se font toutes seules.
+
+**Avec le zip :**
 
 1. Téléchargez le fichier `…-win-x64.zip` de la [dernière version](https://github.com/Kaowain/barnabe-sansquille-jeu/releases/latest) (Windows 10 ou 11, 64 bits).
 2. **Avant d'extraire :** clic droit sur le zip, Propriétés, cochez « Débloquer ». Le jeu n'est pas signé : sans cela, Windows affiche un avertissement.
